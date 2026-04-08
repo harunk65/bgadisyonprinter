@@ -1,0 +1,5 @@
+{
+    "typescript.check.npmIsInstalled": true,
+    "editor.unicodeHighlight.ambiguousCharacters": false,
+    "cmake.ignoreCMakeListsMissing": true
+}

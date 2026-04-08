@@ -1,0 +1,61 @@
+{
+  "name": "bgadisyon",
+  "version": "1.0.8",
+  "description": "BGSOFT ADISYON UYGULAMASI",
+  "main": "main.js",
+  "author": "BGSOFT",
+  "license": "MIT",
+
+  "scripts": {
+    "start": "electron .",
+    "rebuild": "electron-rebuild -f -w escpos,escpos-usb,usb,serialport",
+    "build": "npm run rebuild && electron-builder"
+  },
+
+  "devDependencies": {
+    "electron": "22.3.27",
+    "electron-builder": "^25.0.5",
+    "electron-rebuild": "^3.2.9"
+  },
+
+  "dependencies": {
+    "@serialport/stream": "^13.0.0",
+    "axios": "^1.7.7",
+    "buffer": "^6.0.3",
+    "escpos": "^3.0.0-alpha.6",
+    "escpos-usb": "^3.0.0-alpha.4",
+    "escpos-network": "^3.0.0-alpha.3",
+    "grunt": "^1.6.1",
+    "jimp": "^1.6.0",
+    "net": "^1.0.2",
+    "node-gyp": "^11.0.0",
+    "node-pre-gyp": "^0.17.0",
+    "qr-image": "^3.2.0",
+    "serialport": "^13.0.0",
+    "usb": "^2.14.0"
+  },
+
+  "build": {
+    "appId": "com.bgsoft.bgadisyon",
+    "productName": "BG Adisyon",
+    "asar": true,
+
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": ["x64"]
+        }
+      ],
+      "icon": "customer-service.ico"
+    },
+
+    "nsis": {
+      "oneClick": false,
+      "perMachine": true,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    }
+  }
+}

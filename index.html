@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>BG SOFT ADİSYON YAZICI YÖNETİM PROGRAMI</title>
+    <!-- https://electronjs.org/docs/tutorial/security#csp-meta-tag -->
+    <meta http-equiv="Content-Security-Policy" content="script-src 'self' 'unsafe-inline';" />
+    <link rel="stylesheet" href="loginstyle.css">
+  </head>
+  <body>
+    <div class="main">
+			<div class="login">
+					<label for="chk" aria-hidden="true">GİRİŞ YAP</label>
+					<input type="email" id="email" name="email" placeholder="Email" required="">
+					<input type="password" id="sifre" name="pswd" placeholder="Şifre" required="">
+					<button class="loginbtn" id="loginbtn" data-islem="login"> <div class="loader"></div> Giriş Yap</button>
+          <div class="message" id="message"></div>
+			</div>
+      
+	</div>
+
+    
+    <script src="loginrender.js"></script>   
+  </body>
+</html>

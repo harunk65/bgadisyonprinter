@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>BG SOFT ADİSYON YAZICI YÖNETİM PROGRAMI</title>
+    <!-- https://electronjs.org/docs/tutorial/security#csp-meta-tag -->
+    <meta http-equiv="Content-Security-Policy" content="script-src 'self' 'unsafe-inline';" />
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <aside class="sidenav">
+      <h1 class="logo">
+        <b style="font-size: 24px;">BG</b> <br> 
+        <b style="font-size: 20px;">ADİSYON</b> <br> 
+        <p>Yazıcı Yönetim Programı</p>
+        <p id="firmaAdi"></p>
+        <p>Yazıcınlarınızın sitemden çıktı alabilmesi için bu uygulamayı kapatmayın.</p>
+      </h1>
+      <div id="menuContainer"></div>
+    </aside>
+    <section class="contain">
+      <div class="grid scroll-1">
+        <div id="container" class="container" style="position: relative; float: left; width: 100%;">
+          
+        </div>
+      </div>
+    </section>
+    
+    <label class="day-night">
+      <input type="checkbox" checked />
+      <div></div>
+    </label>
+
+    
+    <script src="render.js"></script>
+    <script src="myjs.js"></script>     
+  </body>
+</html>
